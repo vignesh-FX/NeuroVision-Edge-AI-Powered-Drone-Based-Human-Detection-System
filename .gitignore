@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+dataset/
+cutouts/
+drone_detection/
+runs/
+*.pt
+*.onnx
+*.engine
+.ipynb_checkpoints/
